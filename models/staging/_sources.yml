@@ -1,0 +1,23 @@
+version: 2
+
+sources:
+  - name: pokeapi
+    description: >
+      Datos de Pokemon obtenidos mediante PokeAPI
+      y sincronizados con MotherDuck utilizando Airbyte.
+    database: airbyte_curso
+    schema: main
+    tables:
+      - name: pokemon
+        description: Datos originales de Pokemon.
+
+  - name: openweather
+    description: >
+      Datos meteorologicos obtenidos mediante la API
+      Current Weather de OpenWeather y cargados
+      mediante un conector personalizado de Airbyte.
+    database: airbyte_curso
+    schema: main
+    tables:
+      - name: current_weather
+        description: Observaciones meteorologicas actuales.
