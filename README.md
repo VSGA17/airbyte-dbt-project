@@ -193,3 +193,21 @@ Los resultados exitosos acreditan el funcionamiento
 de las pruebas sobre los datos disponibles, pero no
 constituyen una validacion exhaustiva de todos los
 posibles escenarios de calidad de datos.
+
+---
+
+## Tarea 6 - Pipeline ELT integral
+
+Implementacion de un pipeline MySQL, Airbyte, MotherDuck,
+dbt, Prefect y Metabase.
+
+Resultados:
+
+- 1.735.068 registros sincronizados.
+- 6 modelos dbt.
+- 62 pruebas de calidad aprobadas.
+- 77 columnas documentadas (100%).
+- Dashboard con 8 visualizaciones y 2 filtros.
+- Pipeline Prefect ejecutado exitosamente.
+
+[Ver proyecto completo de la Tarea 6](ecommerce-elt-project/README.md)

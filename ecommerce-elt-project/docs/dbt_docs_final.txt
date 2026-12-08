@@ -1,0 +1,8 @@
+[0m21:29:03  Running with dbt=1.12.8
+[0m21:29:04  Registered adapter: duckdb=1.11.1
+[0m21:29:04  Found 62 data tests, 6 models, 6 sources, 835 macros
+[0m21:29:04
+[0m21:29:04  Concurrency: 2 threads (target='dev')
+[0m21:29:04
+[0m21:29:09  Building catalog
+[0m21:29:10  Catalog written to /home/vasga/proyectos/ingenieria_datos/ecommerce-elt-project/dbt/target/catalog.json

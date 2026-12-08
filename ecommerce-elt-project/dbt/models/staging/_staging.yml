@@ -1,0 +1,147 @@
+version: 2
+models:
+- name: stg_sessions
+  description: Sesiones web normalizadas y clasificadas por canal de adquisicion.
+  columns:
+  - name: website_session_id
+    description: Identificador unico de la sesion.
+    data_tests:
+    - unique
+    - not_null
+  - name: session_date
+    description: Fecha de inicio de la sesion.
+    data_tests:
+    - not_null
+  - name: device_type
+    description: Tipo de dispositivo utilizado.
+    data_tests:
+    - not_null
+    - accepted_values:
+        arguments:
+          values:
+          - desktop
+          - mobile
+    - dbt_expectations.expect_column_values_to_be_in_set:
+        arguments:
+          value_set:
+          - desktop
+          - mobile
+  - name: acquisition_channel
+    description: Canal de adquisicion derivado de UTM y referencia web.
+    data_tests:
+    - not_null
+    - accepted_values:
+        arguments:
+          values:
+          - gsearch
+          - bsearch
+          - socialbook
+          - direct
+          - organic_referral
+  - name: created_at
+    description: Fecha y hora de inicio de la sesion web.
+  - name: user_id
+    description: Identificador del usuario que inicia la sesion.
+  - name: is_repeat_session
+    description: Indicador booleano de sesion recurrente.
+  - name: utm_source
+    description: Fuente de adquisicion del trafico; direct cuando no existe fuente UTM.
+  - name: utm_campaign
+    description: Campana de marketing; none cuando no existe campana registrada.
+  - name: utm_content
+    description: Identificador del contenido publicitario asociado a la sesion.
+  - name: http_referer
+    description: Referencia web desde la cual se origina la visita.
+  - name: session_month
+    description: Mes calendario de inicio de la sesion.
+- name: stg_orders
+  description: Pedidos normalizados con ingresos, costos y margen bruto.
+  columns:
+  - name: order_id
+    description: Identificador unico del pedido.
+    data_tests:
+    - unique
+    - not_null
+  - name: website_session_id
+    description: Sesion asociada al pedido.
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('stg_sessions')
+          field: website_session_id
+  - name: primary_product_id
+    description: Producto principal del pedido.
+    data_tests:
+    - relationships:
+        arguments:
+          to: source('ecommerce', 'products')
+          field: product_id
+  - name: price_usd
+    description: Importe bruto del pedido en USD.
+    data_tests:
+    - not_null
+    - dbt_expectations.expect_column_values_to_be_between:
+        arguments:
+          min_value: 0
+  - name: margin_usd
+    description: Diferencia entre ingresos y costos.
+    data_tests:
+    - not_null
+  - name: cogs_usd
+    description: Costo de los productos vendidos en USD.
+    data_tests:
+    - dbt_expectations.expect_column_values_to_be_between:
+        arguments:
+          min_value: 0
+  - name: items_purchased
+    description: Cantidad de articulos adquiridos en el pedido.
+    data_tests:
+    - dbt_expectations.expect_column_values_to_be_between:
+        arguments:
+          min_value: 1
+  - name: created_at
+    description: Fecha y hora de realizacion del pedido.
+  - name: user_id
+    description: Identificador del usuario que realiza el pedido.
+  - name: order_date
+    description: Fecha calendario de realizacion del pedido.
+  - name: order_month
+    description: Mes calendario de realizacion del pedido.
+- name: stg_order_items
+  description: Articulos vendidos enriquecidos con el nombre del producto.
+  columns:
+  - name: order_item_id
+    description: Identificador unico del articulo vendido.
+    data_tests:
+    - unique
+    - not_null
+  - name: order_id
+    description: Pedido al que pertenece el articulo.
+    data_tests:
+    - not_null
+    - relationships:
+        arguments:
+          to: ref('stg_orders')
+          field: order_id
+  - name: product_id
+    description: Identificador del producto.
+    data_tests:
+    - relationships:
+        arguments:
+          to: source('ecommerce', 'products')
+          field: product_id
+  - name: product_name
+    description: Nombre comercial del producto.
+    data_tests:
+    - not_null
+  - name: created_at
+    description: Fecha y hora de registro del articulo vendido.
+  - name: is_primary_item
+    description: Indicador booleano de articulo principal del pedido.
+  - name: price_usd
+    description: Precio de venta del articulo en USD.
+  - name: cogs_usd
+    description: Costo del articulo vendido en USD.
+  - name: margin_usd
+    description: Diferencia entre precio y costo del articulo en USD.

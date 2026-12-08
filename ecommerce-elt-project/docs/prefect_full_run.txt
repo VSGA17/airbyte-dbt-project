@@ -1,0 +1,188 @@
+12:33:25.317 | INFO    | Flow run 'precise-stallion' - Beginning flow run 'precise-stallion' for flow 'Ecommerce ELT Pipeline'
+12:33:25.328 | INFO    | Flow run 'precise-stallion' - View at http://127.0.0.1:4200/runs/flow-run/d9c043ad-f215-47c8-9619-c05f0578ab64
+12:33:25.330 | INFO    | Flow run 'precise-stallion' - Inicio del pipeline ELT
+12:33:26.487 | INFO    | Task run 'Trigger Airbyte Sync-d95' - Airbyte job iniciado: 4
+12:33:26.493 | INFO    | Task run 'Trigger Airbyte Sync-d95' - Finished in state Completed()
+12:33:26.653 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:33:42.269 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:33:57.427 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:34:12.564 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:34:27.618 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:34:43.263 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:34:58.349 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:35:13.422 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:35:29.043 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:35:44.112 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:35:59.686 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:36:14.747 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:36:30.343 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:36:45.402 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:37:00.937 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:37:15.984 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:37:31.530 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:37:46.597 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:38:02.166 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:38:17.223 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:38:32.787 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:38:47.851 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:39:02.911 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:39:18.440 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:39:33.486 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:39:49.025 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:40:04.118 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:40:19.771 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:40:34.833 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:40:50.434 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:41:05.499 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:41:21.076 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:41:36.130 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:41:51.731 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:42:06.791 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:42:22.427 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:42:37.471 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:42:52.522 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:43:08.163 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: running
+12:43:23.223 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Airbyte job 4: succeeded
+12:43:23.224 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Sincronizacion exitosa
+12:43:23.228 | INFO    | Task run 'Wait for Airbyte Sync-9ed' - Finished in state Completed()
+12:43:23.240 | INFO    | Task run 'Run dbt Build-63b' - Iniciando dbt build
+12:43:27.772 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:27  Running with dbt=1.12.8
+12:43:28.457 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:28  Registered adapter: duckdb=1.11.1
+12:43:29.262 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:29  Found 6 models, 56 data tests, 6 sources, 514 macros
+12:43:29.270 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:29
+12:43:29.272 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:29  Concurrency: 2 threads (target='dev')
+12:43:29.274 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:29
+12:43:33.472 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:33  1 of 62 START test source_not_null_ecommerce_order_item_refunds_order_item_refund_id  [RUN]
+12:43:33.473 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:33  2 of 62 START test source_not_null_ecommerce_order_items_order_item_id ......... [RUN]
+12:43:34.020 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:34  1 of 62 PASS source_not_null_ecommerce_order_item_refunds_order_item_refund_id . [[32mPASS[0m in 0.55s]
+12:43:34.023 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:34  2 of 62 PASS source_not_null_ecommerce_order_items_order_item_id ............... [[32mPASS[0m in 0.55s]
+12:43:34.035 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:34  3 of 62 START test source_not_null_ecommerce_orders_order_id ................... [RUN]
+12:43:34.038 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:34  4 of 62 START test source_not_null_ecommerce_products_product_id ............... [RUN]
+12:43:34.478 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:34  4 of 62 PASS source_not_null_ecommerce_products_product_id ..................... [[32mPASS[0m in 0.44s]
+12:43:34.497 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:34  3 of 62 PASS source_not_null_ecommerce_orders_order_id ......................... [[32mPASS[0m in 0.46s]
+12:43:34.506 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:34  5 of 62 START test source_not_null_ecommerce_website_pageviews_website_pageview_id  [RUN]
+12:43:34.514 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:34  6 of 62 START test source_not_null_ecommerce_website_sessions_website_session_id  [RUN]
+12:43:34.969 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:34  5 of 62 PASS source_not_null_ecommerce_website_pageviews_website_pageview_id ... [[32mPASS[0m in 0.46s]
+12:43:34.975 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:34  6 of 62 PASS source_not_null_ecommerce_website_sessions_website_session_id ..... [[32mPASS[0m in 0.44s]
+12:43:34.982 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:34  7 of 62 START test source_unique_ecommerce_order_item_refunds_order_item_refund_id  [RUN]
+12:43:34.991 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:34  8 of 62 START test source_unique_ecommerce_order_items_order_item_id ........... [RUN]
+12:43:35.429 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:35  8 of 62 PASS source_unique_ecommerce_order_items_order_item_id ................. [[32mPASS[0m in 0.42s]
+12:43:35.431 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:35  7 of 62 PASS source_unique_ecommerce_order_item_refunds_order_item_refund_id ... [[32mPASS[0m in 0.44s]
+12:43:35.439 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:35  9 of 62 START test source_unique_ecommerce_orders_order_id ..................... [RUN]
+12:43:35.441 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:35  10 of 62 START test source_unique_ecommerce_products_product_id ................ [RUN]
+12:43:35.868 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:35  9 of 62 PASS source_unique_ecommerce_orders_order_id ........................... [[32mPASS[0m in 0.43s]
+12:43:35.869 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:35  10 of 62 PASS source_unique_ecommerce_products_product_id ...................... [[32mPASS[0m in 0.43s]
+12:43:35.875 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:35  11 of 62 START test source_unique_ecommerce_website_pageviews_website_pageview_id  [RUN]
+12:43:35.876 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:35  12 of 62 START test source_unique_ecommerce_website_sessions_website_session_id  [RUN]
+12:43:36.332 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:36  12 of 62 PASS source_unique_ecommerce_website_sessions_website_session_id ...... [[32mPASS[0m in 0.45s]
+12:43:36.343 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:36  11 of 62 PASS source_unique_ecommerce_website_pageviews_website_pageview_id .... [[32mPASS[0m in 0.46s]
+12:43:36.353 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:36  13 of 62 START sql view model main_staging.stg_order_items ..................... [RUN]
+12:43:36.373 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:36  14 of 62 START sql view model main_staging.stg_orders .......................... [RUN]
+12:43:38.424 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:38  14 of 62 OK created sql view model main_staging.stg_orders ..................... [[32mOK[0m in 2.04s]
+12:43:38.427 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:38  15 of 62 START sql view model main_staging.stg_sessions ........................ [RUN]
+12:43:38.837 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:38  13 of 62 OK created sql view model main_staging.stg_order_items ................ [[32mOK[0m in 2.47s]
+12:43:38.852 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:38  16 of 62 START test not_null_stg_orders_margin_usd ............................. [RUN]
+12:43:39.258 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:39  16 of 62 PASS not_null_stg_orders_margin_usd ................................... [[32mPASS[0m in 0.40s]
+12:43:39.261 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:39  17 of 62 START test not_null_stg_orders_order_id ............................... [RUN]
+12:43:39.857 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:39  17 of 62 PASS not_null_stg_orders_order_id ..................................... [[32mPASS[0m in 0.59s]
+12:43:39.861 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:39  18 of 62 START test not_null_stg_orders_price_usd .............................. [RUN]
+12:43:40.050 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:40  15 of 62 OK created sql view model main_staging.stg_sessions ................... [[32mOK[0m in 1.62s]
+12:43:40.052 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:40  19 of 62 START test not_null_stg_orders_website_session_id ..................... [RUN]
+12:43:40.479 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:40  19 of 62 PASS not_null_stg_orders_website_session_id ........................... [[32mPASS[0m in 0.43s]
+12:43:40.481 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:40  18 of 62 PASS not_null_stg_orders_price_usd .................................... [[32mPASS[0m in 0.62s]
+12:43:40.485 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:40  20 of 62 START test relationships_stg_orders_primary_product_id__product_id__source_ecommerce_products_  [RUN]
+12:43:40.491 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:40  21 of 62 START test unique_stg_orders_order_id ................................. [RUN]
+12:43:40.908 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:40  21 of 62 PASS unique_stg_orders_order_id ....................................... [[32mPASS[0m in 0.42s]
+12:43:40.913 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:40  22 of 62 START test not_null_stg_order_items_order_id .......................... [RUN]
+12:43:40.934 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:40  20 of 62 PASS relationships_stg_orders_primary_product_id__product_id__source_ecommerce_products_  [[32mPASS[0m in 0.44s]
+12:43:40.940 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:40  23 of 62 START test not_null_stg_order_items_order_item_id ..................... [RUN]
+12:43:41.353 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:41  23 of 62 PASS not_null_stg_order_items_order_item_id ........................... [[32mPASS[0m in 0.41s]
+12:43:41.354 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:41  22 of 62 PASS not_null_stg_order_items_order_id ................................ [[32mPASS[0m in 0.44s]
+12:43:41.362 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:41  24 of 62 START test not_null_stg_order_items_product_name ...................... [RUN]
+12:43:41.363 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:41  25 of 62 START test relationships_stg_order_items_order_id__order_id__ref_stg_orders_  [RUN]
+12:43:41.810 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:41  25 of 62 PASS relationships_stg_order_items_order_id__order_id__ref_stg_orders_  [[32mPASS[0m in 0.44s]
+12:43:41.815 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:41  24 of 62 PASS not_null_stg_order_items_product_name ............................ [[32mPASS[0m in 0.45s]
+12:43:41.829 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:41  26 of 62 START test relationships_stg_order_items_product_id__product_id__source_ecommerce_products_  [RUN]
+12:43:41.832 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:41  27 of 62 START test unique_stg_order_items_order_item_id ....................... [RUN]
+12:43:42.247 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:42  26 of 62 PASS relationships_stg_order_items_product_id__product_id__source_ecommerce_products_  [[32mPASS[0m in 0.42s]
+12:43:42.251 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:42  28 of 62 START test accepted_values_stg_sessions_acquisition_channel__gsearch__bsearch__socialbook__direct__organic_referral  [RUN]
+12:43:42.291 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:42  27 of 62 PASS unique_stg_order_items_order_item_id ............................. [[32mPASS[0m in 0.46s]
+12:43:42.305 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:42  29 of 62 START test accepted_values_stg_sessions_device_type__desktop__mobile .. [RUN]
+12:43:42.706 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:42  29 of 62 PASS accepted_values_stg_sessions_device_type__desktop__mobile ........ [[32mPASS[0m in 0.40s]
+12:43:42.709 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:42  30 of 62 START test not_null_stg_sessions_acquisition_channel .................. [RUN]
+12:43:42.735 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:42  28 of 62 PASS accepted_values_stg_sessions_acquisition_channel__gsearch__bsearch__socialbook__direct__organic_referral  [[32mPASS[0m in 0.48s]
+12:43:42.741 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:42  31 of 62 START test not_null_stg_sessions_device_type .......................... [RUN]
+12:43:43.297 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:43  30 of 62 PASS not_null_stg_sessions_acquisition_channel ........................ [[32mPASS[0m in 0.59s]
+12:43:43.299 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:43  31 of 62 PASS not_null_stg_sessions_device_type ................................ [[32mPASS[0m in 0.55s]
+12:43:43.304 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:43  32 of 62 START test not_null_stg_sessions_session_date ......................... [RUN]
+12:43:43.308 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:43  33 of 62 START test not_null_stg_sessions_website_session_id ................... [RUN]
+12:43:43.751 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:43  32 of 62 PASS not_null_stg_sessions_session_date ............................... [[32mPASS[0m in 0.44s]
+12:43:43.752 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:43  33 of 62 PASS not_null_stg_sessions_website_session_id ......................... [[32mPASS[0m in 0.44s]
+12:43:43.759 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:43  34 of 62 START test relationships_stg_orders_website_session_id__website_session_id__ref_stg_sessions_  [RUN]
+12:43:43.761 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:43  35 of 62 START test unique_stg_sessions_website_session_id ..................... [RUN]
+12:43:44.213 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:44  34 of 62 PASS relationships_stg_orders_website_session_id__website_session_id__ref_stg_sessions_  [[32mPASS[0m in 0.45s]
+12:43:44.215 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:44  35 of 62 PASS unique_stg_sessions_website_session_id ........................... [[32mPASS[0m in 0.45s]
+12:43:44.228 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:44  36 of 62 START sql table model main_marts.fct_channel_performance .............. [RUN]
+12:43:44.231 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:44  37 of 62 START sql table model main_marts.fct_daily_sales ...................... [RUN]
+12:43:45.949 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:45  36 of 62 OK created sql table model main_marts.fct_channel_performance ......... [[32mOK[0m in 1.71s]
+12:43:45.959 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:45  37 of 62 OK created sql table model main_marts.fct_daily_sales ................. [[32mOK[0m in 1.72s]
+12:43:45.962 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:45  38 of 62 START sql table model main_marts.obt_orders_enriched .................. [RUN]
+12:43:45.971 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:45  39 of 62 START test assert_channel_grain ....................................... [RUN]
+12:43:46.389 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:46  39 of 62 PASS assert_channel_grain ............................................. [[32mPASS[0m in 0.41s]
+12:43:46.391 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:46  40 of 62 START test not_null_fct_channel_performance_acquisition_channel ....... [RUN]
+12:43:46.785 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:46  40 of 62 PASS not_null_fct_channel_performance_acquisition_channel ............. [[32mPASS[0m in 0.39s]
+12:43:46.790 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:46  41 of 62 START test not_null_fct_channel_performance_conversion_rate ........... [RUN]
+12:43:47.394 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:47  41 of 62 PASS not_null_fct_channel_performance_conversion_rate ................. [[32mPASS[0m in 0.60s]
+12:43:47.398 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:47  42 of 62 START test not_null_fct_channel_performance_device_type ............... [RUN]
+12:43:47.592 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:47  38 of 62 OK created sql table model main_marts.obt_orders_enriched ............. [[32mOK[0m in 1.63s]
+12:43:47.595 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:47  43 of 62 START test not_null_fct_channel_performance_session_month ............. [RUN]
+12:43:48.182 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:48  43 of 62 PASS not_null_fct_channel_performance_session_month ................... [[32mPASS[0m in 0.58s]
+12:43:48.184 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:48  42 of 62 PASS not_null_fct_channel_performance_device_type ..................... [[32mPASS[0m in 0.78s]
+12:43:48.187 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:48  44 of 62 START test not_null_fct_channel_performance_total_sessions ............ [RUN]
+12:43:48.191 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:48  45 of 62 START test assert_conversion_rate ..................................... [RUN]
+12:43:48.608 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:48  45 of 62 PASS assert_conversion_rate ........................................... [[32mPASS[0m in 0.41s]
+12:43:48.609 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:48  44 of 62 PASS not_null_fct_channel_performance_total_sessions .................. [[32mPASS[0m in 0.42s]
+12:43:48.614 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:48  46 of 62 START test assert_session_reconciliation .............................. [RUN]
+12:43:48.615 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:48  47 of 62 START test not_null_fct_daily_sales_conversion_rate ................... [RUN]
+12:43:49.024 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:49  47 of 62 PASS not_null_fct_daily_sales_conversion_rate ......................... [[32mPASS[0m in 0.41s]
+12:43:49.036 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:49  48 of 62 START test not_null_fct_daily_sales_revenue_usd ....................... [RUN]
+12:43:49.040 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:49  46 of 62 PASS assert_session_reconciliation .................................... [[32mPASS[0m in 0.42s]
+12:43:49.067 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:49  49 of 62 START test not_null_fct_daily_sales_sale_date ......................... [RUN]
+12:43:49.502 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:49  49 of 62 PASS not_null_fct_daily_sales_sale_date ............................... [[32mPASS[0m in 0.43s]
+12:43:49.504 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:49  48 of 62 PASS not_null_fct_daily_sales_revenue_usd ............................. [[32mPASS[0m in 0.46s]
+12:43:49.519 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:49  50 of 62 START test not_null_fct_daily_sales_total_orders ...................... [RUN]
+12:43:49.522 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:49  51 of 62 START test not_null_fct_daily_sales_total_sessions .................... [RUN]
+12:43:49.934 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:49  51 of 62 PASS not_null_fct_daily_sales_total_sessions .......................... [[32mPASS[0m in 0.41s]
+12:43:49.942 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:49  52 of 62 START test unique_fct_daily_sales_sale_date ........................... [RUN]
+12:43:49.946 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:49  50 of 62 PASS not_null_fct_daily_sales_total_orders ............................ [[32mPASS[0m in 0.42s]
+12:43:49.959 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:49  53 of 62 START test accepted_values_obt_orders_enriched_order_tier__low__medium__high  [RUN]
+12:43:50.364 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:50  52 of 62 PASS unique_fct_daily_sales_sale_date ................................. [[32mPASS[0m in 0.42s]
+12:43:50.366 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:50  54 of 62 START test assert_financial_reconciliation ............................ [RUN]
+12:43:50.375 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:50  53 of 62 PASS accepted_values_obt_orders_enriched_order_tier__low__medium__high  [[32mPASS[0m in 0.41s]
+12:43:50.383 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:50  55 of 62 START test not_null_obt_orders_enriched_acquisition_channel ........... [RUN]
+12:43:50.779 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:50  55 of 62 PASS not_null_obt_orders_enriched_acquisition_channel ................. [[32mPASS[0m in 0.39s]
+12:43:50.790 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:50  56 of 62 START test not_null_obt_orders_enriched_margin_usd .................... [RUN]
+12:43:50.823 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:50  54 of 62 PASS assert_financial_reconciliation .................................. [[32mPASS[0m in 0.46s]
+12:43:50.826 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:50  57 of 62 START test not_null_obt_orders_enriched_order_date .................... [RUN]
+12:43:51.177 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:51  56 of 62 PASS not_null_obt_orders_enriched_margin_usd .......................... [[32mPASS[0m in 0.38s]
+12:43:51.188 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:51  58 of 62 START test not_null_obt_orders_enriched_order_id ...................... [RUN]
+12:43:51.219 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:51  57 of 62 PASS not_null_obt_orders_enriched_order_date .......................... [[32mPASS[0m in 0.39s]
+12:43:51.222 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:51  59 of 62 START test not_null_obt_orders_enriched_order_tier .................... [RUN]
+12:43:51.622 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:51  58 of 62 PASS not_null_obt_orders_enriched_order_id ............................ [[32mPASS[0m in 0.43s]
+12:43:51.627 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:51  59 of 62 PASS not_null_obt_orders_enriched_order_tier .......................... [[32mPASS[0m in 0.40s]
+12:43:51.634 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:51  60 of 62 START test not_null_obt_orders_enriched_price_usd ..................... [RUN]
+12:43:51.640 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:51  61 of 62 START test not_null_obt_orders_enriched_primary_product_name .......... [RUN]
+12:43:52.057 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:52  61 of 62 PASS not_null_obt_orders_enriched_primary_product_name ................ [[32mPASS[0m in 0.41s]
+12:43:52.058 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:52  60 of 62 PASS not_null_obt_orders_enriched_price_usd ........................... [[32mPASS[0m in 0.42s]
+12:43:52.064 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:52  62 of 62 START test unique_obt_orders_enriched_order_id ........................ [RUN]
+12:43:52.451 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:52  62 of 62 PASS unique_obt_orders_enriched_order_id .............................. [[32mPASS[0m in 0.39s]
+12:43:52.490 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:52
+12:43:52.491 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:52  Finished running 3 table models, 56 data tests, 3 view models in 0 hours 0 minutes and 23.22 seconds (23.22s).
+12:43:52.587 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:52
+12:43:52.588 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:52  [32mCompleted successfully[0m
+12:43:52.589 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:52
+12:43:52.591 | INFO    | Task run 'Run dbt Build-63b' - [0m15:43:52  Done. PASS=62 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=62
+12:43:54.274 | INFO    | Task run 'Run dbt Build-63b' - dbt build completado correctamente
+12:43:54.277 | INFO    | Task run 'Run dbt Build-63b' - Finished in state Completed()
+12:43:54.281 | INFO    | Flow run 'precise-stallion' - Pipeline ELT completado exitosamente
+12:43:54.323 | INFO    | Flow run 'precise-stallion' - Finished in state Completed()

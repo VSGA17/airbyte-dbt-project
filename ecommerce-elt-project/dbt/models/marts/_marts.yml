@@ -1,0 +1,151 @@
+version: 2
+models:
+- name: fct_daily_sales
+  description: Indicadores diarios atribuidos a la fecha de inicio de sesion.
+  columns:
+  - name: sale_date
+    description: Fecha de inicio de la sesion.
+    data_tests:
+    - unique
+    - not_null
+  - name: total_sessions
+    description: Cantidad de sesiones web.
+    data_tests:
+    - not_null
+  - name: total_orders
+    description: Cantidad de pedidos asociados a las sesiones.
+    data_tests:
+    - not_null
+  - name: conversion_rate
+    description: Porcentaje de sesiones que generaron pedidos.
+    data_tests:
+    - not_null
+    - dbt_expectations.expect_column_values_to_be_between:
+        arguments:
+          min_value: 0
+          max_value: 100
+  - name: revenue_usd
+    description: Ingresos brutos en USD.
+    data_tests:
+    - not_null
+  - name: converted_sessions
+    description: Cantidad de sesiones distintas que generaron al menos un pedido.
+  - name: costs_usd
+    description: Costo total de los productos vendidos en USD.
+  - name: margin_usd
+    description: Ingresos brutos menos costos de productos vendidos en USD.
+  - name: avg_order_value
+    description: Importe bruto promedio por pedido en USD.
+- name: fct_channel_performance
+  description: Indicadores mensuales por canal, fuente, campana y dispositivo.
+  columns:
+  - name: session_month
+    description: Mes de inicio de la sesion.
+    data_tests:
+    - not_null
+  - name: acquisition_channel
+    description: Canal de adquisicion.
+    data_tests:
+    - not_null
+  - name: device_type
+    description: Tipo de dispositivo.
+    data_tests:
+    - not_null
+  - name: total_sessions
+    description: Cantidad de sesiones.
+    data_tests:
+    - not_null
+  - name: conversion_rate
+    description: Porcentaje de sesiones convertidas.
+    data_tests:
+    - not_null
+    - dbt_expectations.expect_column_values_to_be_between:
+        arguments:
+          min_value: 0
+          max_value: 100
+  - name: utm_source
+    description: Fuente de adquisicion del trafico.
+  - name: utm_campaign
+    description: Campana de marketing asociada a la sesion.
+  - name: total_orders
+    description: Cantidad de pedidos asociados al segmento analizado.
+  - name: converted_sessions
+    description: Cantidad de sesiones distintas con al menos un pedido.
+  - name: revenue_usd
+    description: Ingresos brutos atribuidos al segmento en USD.
+  - name: costs_usd
+    description: Costo total de productos vendidos en USD.
+  - name: margin_usd
+    description: Margen bruto del segmento en USD.
+  - name: avg_order_value
+    description: Importe bruto promedio por pedido del segmento en USD.
+- name: obt_orders_enriched
+  description: Tabla analitica enriquecida con granularidad de un pedido por fila.
+  columns:
+  - name: order_id
+    description: Identificador unico del pedido.
+    data_tests:
+    - unique
+    - not_null
+  - name: order_date
+    description: Fecha de realizacion del pedido.
+    data_tests:
+    - not_null
+  - name: acquisition_channel
+    description: Canal de adquisicion asociado al pedido.
+    data_tests:
+    - not_null
+  - name: primary_product_name
+    description: Nombre del producto principal.
+    data_tests:
+    - not_null
+  - name: price_usd
+    description: Ingreso bruto del pedido.
+    data_tests:
+    - not_null
+  - name: margin_usd
+    description: Margen bruto del pedido.
+    data_tests:
+    - not_null
+  - name: order_tier
+    description: Clasificacion del pedido segun su importe.
+    data_tests:
+    - not_null
+    - accepted_values:
+        arguments:
+          values:
+          - low
+          - medium
+          - high
+  - name: created_at
+    description: Fecha y hora de realizacion del pedido.
+  - name: order_month
+    description: Mes calendario de realizacion del pedido.
+  - name: website_session_id
+    description: Identificador de la sesion asociada al pedido.
+  - name: user_id
+    description: Identificador del usuario comprador.
+  - name: session_date
+    description: Fecha de inicio de la sesion asociada al pedido.
+  - name: utm_source
+    description: Fuente de adquisicion de la sesion asociada.
+  - name: utm_campaign
+    description: Campana de marketing de la sesion asociada.
+  - name: device_type
+    description: Tipo de dispositivo utilizado durante la sesion.
+  - name: is_repeat_session
+    description: Indicador booleano de sesion recurrente.
+  - name: primary_product_id
+    description: Identificador del producto principal del pedido.
+  - name: items_purchased
+    description: Cantidad de articulos adquiridos segun el registro del pedido.
+  - name: order_item_count
+    description: Cantidad de registros de articulos asociados al pedido.
+  - name: cogs_usd
+    description: Costo bruto de los productos vendidos en USD.
+  - name: item_revenue_usd
+    description: Suma de los precios de los articulos asociados al pedido.
+  - name: item_costs_usd
+    description: Suma de los costos de los articulos asociados al pedido.
+  - name: margin_pct
+    description: Margen bruto expresado como porcentaje de los ingresos del pedido.

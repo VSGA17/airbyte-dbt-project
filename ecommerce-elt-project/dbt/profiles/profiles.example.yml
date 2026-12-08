@@ -1,0 +1,14 @@
+ecommerce_elt:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "md:airbyte_curso"
+      database: airbyte_curso
+      schema: main
+      threads: 2
+      extensions:
+        - motherduck
+      plugins:
+        - module: motherduck
+      settings: {}

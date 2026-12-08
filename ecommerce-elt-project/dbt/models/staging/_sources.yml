@@ -1,0 +1,56 @@
+version: 2
+
+sources:
+  - name: ecommerce
+    description: Datos originales de Maven Fuzzy Factory sincronizados mediante Airbyte desde MySQL.
+    database: airbyte_curso
+    schema: main
+
+    tables:
+      - name: products
+        description: Catalogo de productos.
+        columns:
+          - name: product_id
+            data_tests:
+              - unique
+              - not_null
+
+      - name: website_sessions
+        description: Sesiones de navegacion del sitio web.
+        columns:
+          - name: website_session_id
+            data_tests:
+              - unique
+              - not_null
+
+      - name: website_pageviews
+        description: Paginas visitadas durante las sesiones.
+        columns:
+          - name: website_pageview_id
+            data_tests:
+              - unique
+              - not_null
+
+      - name: orders
+        description: Pedidos realizados por los clientes.
+        columns:
+          - name: order_id
+            data_tests:
+              - unique
+              - not_null
+
+      - name: order_items
+        description: Articulos incluidos en cada pedido.
+        columns:
+          - name: order_item_id
+            data_tests:
+              - unique
+              - not_null
+
+      - name: order_item_refunds
+        description: Devoluciones de articulos vendidos.
+        columns:
+          - name: order_item_refund_id
+            data_tests:
+              - unique
+              - not_null

@@ -1,0 +1,25 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+data/
+target/
+dbt_packages/
+logs/
+profiles.yml
+.user.yml
+*.duckdb
+*.duckdb.wal
+*:Zone.Identifier
+
+# Backups and temporary files
+*.bak
+*.tmp
+*.log
+*.pem
+*.key
+.pytest_cache/
+.prefect/
