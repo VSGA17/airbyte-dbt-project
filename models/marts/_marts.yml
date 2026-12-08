@@ -1,0 +1,185 @@
+
+version: 2
+
+models:
+  - name: mart_pokemon_stats
+    description: >
+      Tabla analitica desnormalizada bajo el enfoque OBT.
+      Contiene una fila por Pokemon con sus seis estadisticas
+      individuales y sus indicadores agregados.
+      Facilita las consultas sin necesidad de realizar joins
+      ni agregaciones adicionales.
+
+    columns:
+      - name: pokemon_id
+        description: Identificador unico del Pokemon.
+        data_tests:
+          - unique
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_pokemon')
+                field: pokemon_id
+
+      - name: pokemon_name
+        description: Nombre del Pokemon.
+        data_tests:
+          - not_null
+
+      - name: height_m
+        description: Altura expresada en metros.
+
+      - name: weight_kg
+        description: Peso expresado en kilogramos.
+
+      - name: base_experience
+        description: Experiencia base del Pokemon.
+
+      - name: hp
+        description: Puntos de salud.
+
+      - name: attack
+        description: Capacidad de ataque fisico.
+
+      - name: defense
+        description: Capacidad de defensa fisica.
+
+      - name: special_attack
+        description: Capacidad de ataque especial.
+
+      - name: special_defense
+        description: Capacidad de defensa especial.
+
+      - name: speed
+        description: Velocidad del Pokemon.
+
+      - name: total_stats
+        description: Cantidad de estadisticas individuales.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [6]
+                quote: false
+
+      - name: total_base_stats
+        description: Suma de las seis estadisticas base.
+        data_tests:
+          - not_null
+
+      - name: avg_base_stat
+        description: Promedio de las estadisticas base.
+
+      - name: total_effort
+        description: Suma de los puntos de esfuerzo.
+
+      - name: extracted_at
+        description: Fecha y hora de extraccion de los datos.
+
+  - name: mart_weather
+    description: >
+      Tabla analitica desnormalizada de observaciones
+      meteorologicas. Contiene variables originales
+      estandarizadas, conversiones de unidades,
+      indicadores derivados y categorias analiticas.
+      Cada fila representa una observacion meteorologica.
+
+    data_tests:
+      - dbt_expectations.expect_compound_columns_to_be_unique:
+          arguments:
+            column_list:
+              - city_id
+              - observation_timestamp
+
+    columns:
+      - name: city_id
+        description: Identificador de la ciudad.
+        data_tests:
+          - not_null
+
+      - name: city_name
+        description: Nombre de la ciudad.
+
+      - name: country_code
+        description: Codigo del pais.
+
+      - name: observation_timestamp
+        description: Fecha y hora de la observacion.
+        data_tests:
+          - not_null
+
+      - name: observation_date_utc
+        description: Fecha de la observacion en UTC.
+
+      - name: latitude
+        description: Latitud geografica.
+
+      - name: longitude
+        description: Longitud geografica.
+
+      - name: temperature_c
+        description: Temperatura en grados Celsius.
+        data_tests:
+          - not_null
+
+      - name: feels_like_c
+        description: Sensacion termica en grados Celsius.
+
+      - name: min_temperature_c
+        description: Temperatura minima reportada.
+
+      - name: max_temperature_c
+        description: Temperatura maxima reportada.
+
+      - name: thermal_difference_c
+        description: Diferencia entre sensacion termica y temperatura.
+
+      - name: humidity_pct
+        description: Humedad relativa en porcentaje.
+
+      - name: pressure_hpa
+        description: Presion atmosferica en hectopascales.
+
+      - name: wind_speed_ms
+        description: Velocidad del viento en metros por segundo.
+
+      - name: wind_speed_kmh
+        description: Velocidad del viento en kilometros por hora.
+        data_tests:
+          - dbt_expectations.expect_column_values_to_be_between:
+              arguments:
+                min_value: 0
+
+      - name: cloudiness_pct
+        description: Porcentaje de nubosidad.
+
+      - name: weather_description
+        description: Descripcion de las condiciones meteorologicas.
+
+      - name: visibility_km
+        description: Visibilidad expresada en kilometros.
+        data_tests:
+          - dbt_expectations.expect_column_values_to_be_between:
+              arguments:
+                min_value: 0
+
+      - name: temperature_category
+        description: >
+          Categoria analitica de temperatura definida
+          para los fines de este proyecto.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['cold', 'mild', 'warm', 'hot']
+
+      - name: humidity_category
+        description: >
+          Categoria analitica de humedad definida
+          para los fines de este proyecto.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['low', 'moderate', 'high']
+
+      - name: extracted_at
+        description: Fecha y hora de extraccion de los datos.

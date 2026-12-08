@@ -1,0 +1,74 @@
+
+version: 2
+
+models:
+  - name: int_pokemon_stats
+    description: >
+      Modelo intermedio que transforma las estadisticas
+      almacenadas en JSON en registros individuales.
+      Cada fila representa una estadistica de un Pokemon.
+      Tambien convierte la altura a metros y el peso
+      a kilogramos.
+
+    data_tests:
+      - dbt_expectations.expect_compound_columns_to_be_unique:
+          arguments:
+            column_list:
+              - pokemon_id
+              - stat_name
+
+    columns:
+      - name: pokemon_id
+        description: Identificador unico del Pokemon de origen.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_pokemon')
+                field: pokemon_id
+
+      - name: pokemon_name
+        description: Nombre del Pokemon.
+        data_tests:
+          - not_null
+
+      - name: height_m
+        description: Altura del Pokemon expresada en metros.
+
+      - name: weight_kg
+        description: Peso del Pokemon expresado en kilogramos.
+
+      - name: base_experience
+        description: Experiencia base del Pokemon.
+
+      - name: stat_name
+        description: Nombre de la estadistica individual.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - hp
+                  - attack
+                  - defense
+                  - special-attack
+                  - special-defense
+                  - speed
+
+      - name: base_stat
+        description: Valor base de la estadistica individual.
+        data_tests:
+          - not_null
+          - dbt_expectations.expect_column_values_to_be_between:
+              arguments:
+                min_value: 1
+
+      - name: effort
+        description: Puntos de esfuerzo asociados a la estadistica.
+        data_tests:
+          - not_null
+          - dbt_expectations.expect_column_values_to_be_between:
+              arguments:
+                min_value: 0
+      - name: extracted_at
+        description: Fecha y hora de extraccion de los datos.

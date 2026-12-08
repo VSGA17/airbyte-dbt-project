@@ -1,0 +1,150 @@
+
+version: 2
+
+models:
+  - name: stg_pokemon
+    description: >
+      Modelo de staging que estandariza los datos de PokeAPI,
+      convierte los tipos de datos y conserva las estructuras
+      JSON necesarias para las transformaciones posteriores.
+
+    columns:
+      - name: pokemon_id
+        description: Identificador unico del Pokemon.
+        data_tests:
+          - unique
+          - not_null
+
+      - name: pokemon_name
+        description: Nombre del Pokemon.
+        data_tests:
+          - not_null
+
+      - name: height_dm
+        description: Altura expresada en decimetros.
+        data_tests:
+          - dbt_expectations.expect_column_values_to_be_between:
+              arguments:
+                min_value: 0
+
+      - name: weight_hg
+        description: Peso expresado en hectogramos.
+        data_tests:
+          - dbt_expectations.expect_column_values_to_be_between:
+              arguments:
+                min_value: 0
+
+      - name: base_experience
+        description: Experiencia base del Pokemon.
+
+      - name: is_default
+        description: Indica si corresponde a la variedad predeterminada.
+
+      - name: pokemon_order
+        description: Orden del Pokemon en el catalogo.
+
+      - name: stats_json
+        description: Estadisticas originales en formato JSON.
+        data_tests:
+          - not_null
+
+      - name: types_json
+        description: Tipos del Pokemon en formato JSON.
+
+      - name: abilities_json
+        description: Habilidades del Pokemon en formato JSON.
+
+      - name: airbyte_raw_id
+        description: Identificador del registro generado por Airbyte.
+
+      - name: extracted_at
+        description: Fecha y hora de extraccion del registro.
+
+  - name: stg_openweather
+    description: >
+      Modelo de staging que extrae y estandariza las
+      observaciones meteorologicas de OpenWeather,
+      convirtiendo estructuras JSON en columnas analiticas.
+
+    columns:
+      - name: city_id
+        description: Identificador de la ciudad.
+        data_tests:
+          - not_null
+
+      - name: city_name
+        description: Nombre de la ciudad.
+        data_tests:
+          - not_null
+
+      - name: observation_timestamp
+        description: Fecha y hora de la observacion meteorologica.
+        data_tests:
+          - not_null
+
+      - name: latitude
+        description: Latitud geografica en grados decimales.
+        data_tests:
+          - dbt_expectations.expect_column_values_to_be_between:
+              arguments:
+                min_value: -90
+                max_value: 90
+
+      - name: longitude
+        description: Longitud geografica en grados decimales.
+        data_tests:
+          - dbt_expectations.expect_column_values_to_be_between:
+              arguments:
+                min_value: -180
+                max_value: 180
+
+      - name: temperature_c
+        description: Temperatura observada en grados Celsius.
+        data_tests:
+          - not_null
+
+      - name: feels_like_c
+        description: Sensacion termica en grados Celsius.
+
+      - name: min_temperature_c
+        description: Temperatura minima reportada.
+
+      - name: max_temperature_c
+        description: Temperatura maxima reportada.
+
+      - name: humidity_pct
+        description: Humedad relativa expresada en porcentaje.
+        data_tests:
+          - dbt_expectations.expect_column_values_to_be_between:
+              arguments:
+                min_value: 0
+                max_value: 100
+
+      - name: pressure_hpa
+        description: Presion atmosferica en hectopascales.
+
+      - name: wind_speed_ms
+        description: Velocidad del viento en metros por segundo.
+
+      - name: cloudiness_pct
+        description: Nubosidad expresada en porcentaje.
+        data_tests:
+          - dbt_expectations.expect_column_values_to_be_between:
+              arguments:
+                min_value: 0
+                max_value: 100
+
+      - name: weather_description
+        description: Descripcion de las condiciones meteorologicas.
+
+      - name: country_code
+        description: Codigo del pais de la observacion.
+
+      - name: visibility_m
+        description: Visibilidad expresada en metros.
+
+      - name: airbyte_raw_id
+        description: Identificador del registro generado por Airbyte.
+
+      - name: extracted_at
+        description: Fecha y hora de extraccion del registro.
